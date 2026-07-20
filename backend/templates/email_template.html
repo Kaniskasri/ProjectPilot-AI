@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>$subject</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f5f7;font-family:Segoe UI,Arial,sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f5f7;padding:24px 0;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="background-color:#ffffff;border-radius:8px;overflow:hidden;">
+          <tr>
+            <td style="background-color:#1f2933;padding:20px 32px;">
+              <span style="color:#ffffff;font-size:20px;font-weight:600;">ProjectPilot AI</span>
+              <div style="color:#9aa5b1;font-size:13px;margin-top:4px;">Daily Development Report -- $repository</div>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:24px 32px 8px 32px;">
+              <span style="display:inline-block;background-color:$health_color;color:#ffffff;border-radius:16px;padding:6px 16px;font-size:14px;font-weight:600;">
+                Project Health: $project_health%
+              </span>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:16px 32px;">
+              <h3 style="margin:0 0 8px 0;color:#1f2933;font-size:16px;">Today's Recommended Task</h3>
+              <p style="margin:0;color:#323f4b;font-size:14px;line-height:1.5;">
+                <strong>$next_task</strong><br/>
+                Priority: $priority &nbsp;|&nbsp; Estimated effort: $estimated_effort
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 32px 16px 32px;">
+              <h3 style="margin:0 0 8px 0;color:#1f2933;font-size:16px;">Completed Features</h3>
+              <div style="color:#323f4b;font-size:14px;line-height:1.6;">$completed_features_html</div>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 32px 16px 32px;">
+              <h3 style="margin:0 0 8px 0;color:#1f2933;font-size:16px;">Missing Features</h3>
+              <div style="color:#323f4b;font-size:14px;line-height:1.6;">$missing_features_html</div>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 32px 24px 32px;">
+              <h3 style="margin:0 0 8px 0;color:#e12d39;font-size:16px;">Risks</h3>
+              <div style="color:#323f4b;font-size:14px;line-height:1.6;">$risks_html</div>
+            </td>
+          </tr>
+          <tr>
+            <td style="background-color:#f4f5f7;padding:16px 32px;color:#9aa5b1;font-size:12px;">
+              Generated automatically by ProjectPilot AI -- $generated_at
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
